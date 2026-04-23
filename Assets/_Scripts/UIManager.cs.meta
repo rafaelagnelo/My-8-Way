@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3dcd8e94b68923c41a1e9898fde5deff
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - endGamePanel: {fileID: 4326294051230686812, guid: c0a7dd471af5a044699c296b37ec321a, type: 3}
+  - scoreText: {fileID: 2756692842390620683, guid: 53ea085f92f9b494fb6a9e37b12aef7a, type: 3}
+  - timeText: {fileID: 6807343258185795691, guid: 03d47a286b70e53469d9f6470c3f1b37, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
